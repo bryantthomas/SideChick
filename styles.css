@@ -223,7 +223,6 @@ figcaption {
     font-size: 0.95em;
 }
 
-/* Menu Table (Rubric Requirement) */
 .menu-table {
     width: 100%;
     border-collapse: collapse;
@@ -252,7 +251,6 @@ figcaption {
     background-color: #fff2f4;
 }
 
-/* Video Container (Rubric Requirement) */
 .video-box {
     max-width: 720px;
     margin: 20px auto;
@@ -267,7 +265,7 @@ figcaption {
     background-color: #000000;
 }
 
-/* Careers Form (Rubric Requirement) */
+
 .career-form {
     max-width: 650px;
     margin: 20px auto;
